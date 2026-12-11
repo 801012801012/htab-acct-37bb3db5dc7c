@@ -1,10 +1,10 @@
 {
  "h": "37bb3db5dc7c",
- "plan": "M",
- "exp": 1797002739527,
- "code": "HTABMINUTE1",
- "payload": "C:HTABMINUTE1",
- "at": 1797003491580,
+ "plan": "Y",
+ "exp": 1828539494965,
+ "code": "HTABTRIAL365",
+ "payload": "C:HTABTRIAL365",
+ "at": 1797003494835,
  "dev": "Dmxj1iw7x3hio7n0w",
- "at2": 1797003491584
+ "at2": 1797003494840
 }
